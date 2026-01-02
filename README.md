@@ -1,103 +1,67 @@
-State-Based Smart Intrusion Detection System
+# State-Based Smart Intrusion Detection System
 
-🔍 Overview
+## 🔗 Link
+Tinkercad Simulation / GitHub Repository Link
 
-A state-machine-driven smart intrusion detection system built using Arduino and an ultrasonic sensor. The system detects intrusions, triggers latched audio-visual alerts, and requires an explicit reset to return to safe operation, ensuring reliable and fail-safe behavior.
+---
 
-The project is developed and validated in Tinkercad and is fully ready for physical hardware deployment.
+## 🧠 Description
+A smart intrusion detection system built using Arduino and an ultrasonic sensor, designed with a finite state machine (FSM) approach. The system generates latched audio-visual alerts upon intrusion detection and requires an explicit reset to return to normal operation, ensuring reliable and fail-safe behavior.
 
-✨ Features
+---
 
-Ultrasonic-based intrusion detection
+## ⚙️ Technologies Used
+- Arduino Uno (ATmega328)
+- Ultrasonic Sensor (HC-SR04)
+- Embedded C/C++
+- Tinkercad
+- Finite State Machine (FSM)
+- LCD Display
+- LED & Buzzer
 
-Finite State Machine (SAFE / ALERT) design
+---
 
-Latched alert mechanism (no auto-reset)
+## ✨ Key Features
+- Ultrasonic-based intrusion detection  
+- FSM-driven SAFE and ALERT states  
+- Latched alert mechanism (no auto reset)  
+- LCD-based system status display  
+- Audio-visual alerts using LED and buzzer  
+- Controlled reset logic  
+- Simulation-to-hardware ready design  
 
-LCD status display
+---
 
-LED and buzzer alerts
+## 🔄 Working Logic
+- System starts in SAFE state and continuously monitors distance  
+- If distance falls below the defined threshold, ALERT state is triggered  
+- LED and buzzer remain active until reset  
+- System returns to SAFE state only after reset  
 
-Controlled reset logic
+---
 
-Simulation-to-hardware compatible
+## 🧪 Simulation Details
+- Fully simulated and tested using Tinkercad  
+- Logic validated for real Arduino hardware deployment  
+- Python serial integration supported for physical hardware (not available in browser-based simulation)
 
-🧰 Tech Stack
+---
 
-Arduino Uno (ATmega328)
+## 🚀 Future Enhancements
+- Python-based serial monitoring and override  
+- Camera or biometric authentication  
+- IoT cloud logging and alerts  
+- Mobile notification support  
 
-Ultrasonic Sensor (HC-SR04)
+---
 
-Embedded C/C++
+## ✅ Project Status
+- Completed  
+- Simulation tested  
+- Hardware ready  
+- Resume and interview ready  
 
-Tinkercad
+---
 
-Finite State Machine (FSM)
-
-LCD Display
-
-LED & Buzzer
-
-⚙️ System Logic
-
-The system operates using two states:
-
-SAFE
-
-Continuously measures distance
-
-Displays status on LCD
-
-ALERT
-
-Triggered when distance ≤ threshold
-
-Activates LED and buzzer
-
-Alert remains latched until reset
-
-This approach prevents missed short-duration intrusions and improves system safety.
-
-🔄 Workflow
-
-Measure distance using ultrasonic sensor
-
-Process input using FSM logic
-
-Trigger ALERT if threshold is crossed
-
-Latch alert state
-
-Reset system manually to return to SAFE
-
-🧪 Simulation Notes
-
-Circuit and logic validated using Tinkercad
-
-Designed to directly map to real Arduino hardware
-
-Python/serial integration is intended for physical hardware only (browser simulators do not expose COM ports)
-
-📈 Future Scope
-
-Python-based serial monitoring
-
-Camera or biometric authentication
-
-IoT cloud alerts and logging
-
-Mobile notification system
-
-📌 Project Status
-
-✔ Completed
-
-✔ Simulation tested
-
-✔ Hardware ready
-
-✔ Resume & interview ready
-
-📝 One-Line Description
-
-A finite-state-machine-based Arduino intrusion detection system with ultrasonic sensing and latched alert logic for reliable security monitoring.
+## 📝 Summary
+A finite-state-machine-based Arduino intrusion detection system using ultrasonic sensing with latched alerts and controlled reset for reliable security monitoring.
