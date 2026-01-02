@@ -1,4 +1,5 @@
 State-Based Smart Intrusion Detection System
+
 🔍 Overview
 
 A state-machine-driven smart intrusion detection system built using Arduino and an ultrasonic sensor. The system detects intrusions, triggers latched audio-visual alerts, and requires an explicit reset to return to safe operation, ensuring reliable and fail-safe behavior.
